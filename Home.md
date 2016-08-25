@@ -13,3 +13,8 @@ Basic elements and Features of NodeJsCMS
 * Permission of access
 * Post 
 * Images
+
+<b>Tecnologies</b>
+* NodeJS
+* AngularJS(Changeable)
+* MongoDB(Changeable)
